@@ -84,9 +84,6 @@ class Snake(GameObject):
         super().__init__(body_color=body_color)
         self.reset()
 
-    from random import choice
-
-
     def reset(self):
         """Сбрасывает змейку в начальное состояние."""
         self.length = 1
