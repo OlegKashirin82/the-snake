@@ -1,4 +1,4 @@
-from random import chois, randint
+from random import choice, randint
 
 import pygame
 
