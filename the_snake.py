@@ -1,4 +1,4 @@
-from random import choice, randint
+from random import chois, randint
 
 import pygame
 
@@ -84,14 +84,17 @@ class Snake(GameObject):
         super().__init__(body_color=body_color)
         self.reset()
 
-    def reset(self):
-        """Сбрасывает змейку в начальное состояние."""
-        self.length = 1
-        self.positions = [(SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2)]
-        self.position = self.positions[0]
-        self.direction = RIGHT
-        self.next_direction = None
-        self.last = None
+    from random import choice
+
+
+def reset(self):
+    """Сбрасывает змейку в начальное состояние."""
+    self.length = 1
+    self.positions = [(SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2)]
+    self.position = self.positions[0]
+    self.direction = choice((UP, DOWN, LEFT, RIGHT))
+    self.next_direction = None
+    self.last = None
 
     def get_head_position(self):
         """Возвращает текущие координаты головы змейки."""
